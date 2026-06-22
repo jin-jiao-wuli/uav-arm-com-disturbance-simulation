@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="无人机+机械臂 (0) .SLDASM">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.0060529 -0.0029118 0.014024"
+        rpy="0 0 0" />
+      <mass
+        value="3.1133" />
+      <inertia
+        ixx="0.040899"
+        ixy="5.8144E-05"
+        ixz="-4.4925E-06"
+        iyy="0.041274"
+        iyz="1.5919E-06"
+        izz="0.081111" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://无人机+机械臂 (0) .SLDASM/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://无人机+机械臂 (0) .SLDASM/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="upper_arm_link">
+    <inertial>
+      <origin
+        xyz="0.092355 0.014019 0.0023962"
+        rpy="0 0 0" />
+      <mass
+        value="0.50901" />
+      <inertia
+        ixx="0.00015945"
+        ixy="-2.7553E-05"
+        ixz="2.3822E-08"
+        iyy="0.0001966"
+        iyz="7.5628E-09"
+        izz="0.00028377" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://无人机+机械臂 (0) .SLDASM/meshes/upper_arm_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://无人机+机械臂 (0) .SLDASM/meshes/upper_arm_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint1_shoulder_pitch"
+    type="revolute">
+    <origin
+      xyz="0.047758 -0.00055879 0.074984"
+      rpy="1.5708 -1.5708 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="upper_arm_link" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-0.349"
+      upper="1.571"
+      effort="8"
+      velocity="1" />
+  </joint>
+  <link
+    name="forearm_link">
+    <inertial>
+      <origin
+        xyz="0.037946 8.3657E-06 0.0027613"
+        rpy="0 0 0" />
+      <mass
+        value="0.12185" />
+      <inertia
+        ixx="1.5308E-05"
+        ixy="-1.6269E-08"
+        ixz="-2.7195E-08"
+        iyy="2.5718E-05"
+        iyz="2.1166E-09"
+        izz="1.9994E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://无人机+机械臂 (0) .SLDASM/meshes/forearm_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://无人机+机械臂 (0) .SLDASM/meshes/forearm_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint2_elbow_pitch"
+    type="revolute">
+    <origin
+      xyz="0.14202 0.016 0.00035882"
+      rpy="0 0 0" />
+    <parent
+      link="upper_arm_link" />
+    <child
+      link="forearm_link" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-1.745"
+      upper="1.745"
+      effort="5"
+      velocity="1" />
+  </joint>
+  <link
+    name="wrist_tool_link">
+    <inertial>
+      <origin
+        xyz="8.1653E-07 -0.046243 -5.7921E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.32066" />
+      <inertia
+        ixx="6.5825E-05"
+        ixy="1.8758E-09"
+        ixz="4.4416E-09"
+        iyy="8.1152E-05"
+        iyz="-8.7397E-09"
+        izz="6.5278E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://无人机+机械臂 (0) .SLDASM/meshes/wrist_tool_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://无人机+机械臂 (0) .SLDASM/meshes/wrist_tool_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint3_wrist_compliance"
+    type="revolute">
+    <origin
+      xyz="0.128 -0.00013406 -0.00020003"
+      rpy="0 0 1.5708" />
+    <parent
+      link="forearm_link" />
+    <child
+      link="wrist_tool_link" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-0.262"
+      upper="0.262"
+      effort="0.8"
+      velocity="1" />
+  </joint>
+</robot>

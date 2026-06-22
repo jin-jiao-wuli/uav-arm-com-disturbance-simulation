@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "UAV-Arm Center-of-Mass Disturbance Simulation"
+message: "If you use this repository, please cite the associated manuscript and this software package."
+type: software
+authors:
+  - name: "UAV-Arm Center-of-Mass Disturbance Simulation Authors"
+year: 2026
+license: MIT
+repository-code: "https://github.com/jin-jiao-wuli/uav-arm-com-disturbance-simulation"
+abstract: "MATLAB scripts, URDF parameters, and CSV outputs for reproducing UAV-arm center-of-mass disturbance simulations."

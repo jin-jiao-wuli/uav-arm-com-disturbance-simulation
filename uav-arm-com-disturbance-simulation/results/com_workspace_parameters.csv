@@ -1,0 +1,2 @@
+M_total_kg,m_base_kg,m_arm_kg,r_base_x_m,r_base_y_m,r_base_z_m,q1_min_deg,q1_max_deg,q2_min_deg,q2_max_deg,q3_fixed_deg
+4.06482,3.1133,0.95152,0.0060529,-0.0029118,0.014024,0,90,-45,45,0
